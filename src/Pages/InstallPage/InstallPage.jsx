@@ -119,4 +119,3 @@ const InstallPage = () => {
 export default InstallPage;
 
 
-;
